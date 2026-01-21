@@ -1,0 +1,26 @@
+body{
+  font-family:'Segoe UI',sans-serif;
+  scroll-behavior:smooth;
+  padding-top:90px;
+}
+.hero{
+  min-height:100vh;
+  background-image:
+  url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size:cover;
+  background-position:center;
+}
+.text-tosca{color:#008080!important}
+.btn-tosca{background:#008080;border:none}
+.btn-tosca:hover{background:#006666}
+
+
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all .8s ease;
+}
+.fade.show{
+  opacity:1;
+  transform:none;
+}
